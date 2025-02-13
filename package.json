@@ -1,0 +1,10 @@
+{
+  "name": "cli-spinner-kit",
+  "version": "0.1.1",
+  "type": "module",
+  "description": "Zero-dependency ANSI progress bar and table formatter",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "node --test dist/*.test.js"
+  }
+}
