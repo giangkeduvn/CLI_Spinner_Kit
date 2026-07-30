@@ -1,6 +1,6 @@
 {
   "name": "cli-spinner-kit",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "type": "module",
   "description": "Zero-dependency ANSI progress bar and table formatter",
   "scripts": {
